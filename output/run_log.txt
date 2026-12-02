@@ -1034,3 +1034,31 @@
 [metrics] snapshot 2026-11-05 saved, 16 etfs
 [dashboard] saved /home/runner/work/national-team-tracker/national-team-tracker/output/dashboard.html (1054302 bytes)
 ===== run done =====
+===== national-team-tracker run =====
+[seed] 份额历史已足够（410 个交易日），跳过回补
+[warn] SSE today fetch fail: "None of [Index(['序号', '基金代码', '基金简称', 'ETF类型', '统计日期', '基金份额'], dtype='str')] are in the [columns]"
+[warn] SZSE today fetch fail: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+  quote 510300: 3527 rows
+  quote 510310: 3326 rows
+  quote 510330: 3369 rows
+  quote 159919: 3525 rows
+  quote 510050: 5292 rows
+  quote 510180: 4991 rows
+  quote 563360: 519 rows
+  quote 159352: 519 rows
+  quote 563800: 495 rows
+  quote 510500: 3330 rows
+  quote 512500: 2751 rows
+  quote 512100: 2446 rows
+  quote 159845: 1375 rows
+  quote 560010: 1047 rows
+  quote 588000: 1466 rows
+  quote 159915: 3635 rows
+[quote] total 83210 rows, nav total 10718 rows
+[clean] share: 4924 -> 4924 rows (-0)
+[clean] quote: 83210 -> 41613 rows (-41597)
+[clean] nav: 10718 -> 10718 rows (-0)
+[clean] history normalized, removed 41597 duplicated rows
+[metrics] snapshot 2026-11-05 saved, 16 etfs
+[dashboard] saved /home/runner/work/national-team-tracker/national-team-tracker/output/dashboard.html (1054302 bytes)
+===== run done =====
