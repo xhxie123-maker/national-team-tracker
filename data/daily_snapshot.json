@@ -1,32 +1,32 @@
 {
  "date": "2026-11-05",
- "generated_at": "2026-12-24 23:26:48",
+ "generated_at": "2026-12-25 23:31:45",
  "pool_size": 16,
  "total_net_inflow_1d": 2164117280.0,
  "total_net_inflow_5d": 154525670419.99997,
  "top_anomalies": [
   {
    "name": "A500ETF华泰柏瑞",
-   "anomaly_score": 67.8,
+   "anomaly_score": 67.7,
    "share_chg_1d_pct": 2.293331427842804,
    "share_chg_5d_pct": 11.345213968148492,
-   "volume_ratio": 1.169086045102236,
+   "volume_ratio": 1.1627019961620781,
    "net_inflow_1d": 1061143199.9999999
   },
   {
    "name": "科创50ETF华夏",
-   "anomaly_score": 64.7,
+   "anomaly_score": 64.6,
    "share_chg_1d_pct": 1.212040141403481,
    "share_chg_5d_pct": 23.549600375377633,
-   "volume_ratio": 1.8262350619442254,
+   "volume_ratio": 1.8222050707230129,
    "net_inflow_1d": 1765860600.0
   },
   {
    "name": "沪深300ETF华夏",
-   "anomaly_score": 60.5,
+   "anomaly_score": 60.3,
    "share_chg_1d_pct": 0.44098164112194027,
    "share_chg_5d_pct": 14.468720018937775,
-   "volume_ratio": 2.196087926487541,
+   "volume_ratio": 2.183327815686066,
    "net_inflow_1d": 298983240.0
   }
  ],
@@ -50,11 +50,11 @@
    "net_inflow_1d": 539368830.0,
    "net_inflow_5d": 37785992579.99997,
    "amount": 7523081499.0,
-   "amount_ma20": 7245729094.7,
-   "volume_ratio": 1.0382780532745661,
+   "amount_ma20": 7491490181.75,
+   "volume_ratio": 1.004216960375515,
    "close": 4.195,
    "premium_pct": 0.09783101481781742,
-   "anomaly_score": 34.9,
+   "anomaly_score": 34.2,
    "anomaly_flag": false
   },
   {
@@ -76,8 +76,8 @@
    "net_inflow_1d": 300580020.0,
    "net_inflow_5d": 14783405130.0,
    "amount": 1417972130.0,
-   "amount_ma20": 2277089388.95,
-   "volume_ratio": 0.6227125456211661,
+   "amount_ma20": 2186656774.8,
+   "volume_ratio": 0.6484657978066508,
    "close": 4.072,
    "premium_pct": -0.022097277124399906,
    "anomaly_score": 34.3,
@@ -102,11 +102,11 @@
    "net_inflow_1d": 298983240.0,
    "net_inflow_5d": 8607570120.0,
    "amount": 1122922036.0,
-   "amount_ma20": 511328359.15,
-   "volume_ratio": 2.196087926487541,
+   "amount_ma20": 514316736.1,
+   "volume_ratio": 2.183327815686066,
    "close": 4.364,
    "premium_pct": -0.16243050948274718,
-   "anomaly_score": 60.5,
+   "anomaly_score": 60.3,
    "anomaly_flag": true
   },
   {
@@ -128,11 +128,11 @@
    "net_inflow_1d": null,
    "net_inflow_5d": null,
    "amount": 1460140113.0,
-   "amount_ma20": 805218000.1,
-   "volume_ratio": 1.8133475814234967,
+   "amount_ma20": 819346113.1,
+   "volume_ratio": 1.782079745854353,
    "close": 4.373,
    "premium_pct": -0.06398829928241367,
-   "anomaly_score": 16.3,
+   "anomaly_score": 15.6,
    "anomaly_flag": false
   },
   {
@@ -154,8 +154,8 @@
    "net_inflow_1d": -419583510.0,
    "net_inflow_5d": 11349865890.0,
    "amount": 1991302797.0,
-   "amount_ma20": 2269967588.55,
-   "volume_ratio": 0.8772384271230919,
+   "amount_ma20": 2233377167.25,
+   "volume_ratio": 0.8916106183049812,
    "close": 2.93,
    "premium_pct": -0.0716210224753544,
    "anomaly_score": 43.1,
@@ -180,11 +180,11 @@
    "net_inflow_1d": 1863100.0,
    "net_inflow_5d": 14904800.0,
    "amount": 81660217.0,
-   "amount_ma20": 64627192.75,
-   "volume_ratio": 1.2635581637576234,
+   "amount_ma20": 62890669.85,
+   "volume_ratio": 1.2984472449532989,
    "close": 3.722,
    "premium_pct": -0.11271536686168204,
-   "anomaly_score": 6.2,
+   "anomaly_score": 6.9,
    "anomaly_flag": false
   },
   {
@@ -206,11 +206,11 @@
    "net_inflow_1d": 1061143199.9999999,
    "net_inflow_5d": 4822759800.0,
    "amount": 6860477170.0,
-   "amount_ma20": 5868239723.45,
-   "volume_ratio": 1.169086045102236,
+   "amount_ma20": 5900460472.8,
+   "volume_ratio": 1.1627019961620781,
    "close": 1.133,
    "premium_pct": -0.061744729646284746,
-   "anomaly_score": 67.8,
+   "anomaly_score": 67.7,
    "anomaly_flag": true
   },
   {
@@ -232,11 +232,11 @@
    "net_inflow_1d": null,
    "net_inflow_5d": null,
    "amount": 7047395341.0,
-   "amount_ma20": 5278488506.15,
-   "volume_ratio": 1.335116166832425,
+   "amount_ma20": 5298011875.55,
+   "volume_ratio": 1.3301962144560864,
    "close": 1.12,
    "premium_pct": 0.09831084100455634,
-   "anomaly_score": 6.7,
+   "anomaly_score": 6.6,
    "anomaly_flag": false
   },
   {
@@ -258,11 +258,11 @@
    "net_inflow_1d": -19315800.0,
    "net_inflow_5d": 2166588900.0,
    "amount": 498835713.0,
-   "amount_ma20": 402916981.45,
-   "volume_ratio": 1.2380607816647784,
+   "amount_ma20": 428331739.75,
+   "volume_ratio": 1.1646013281461476,
    "close": 1.072,
    "premium_pct": -0.10250675612709648,
-   "anomaly_score": 36.9,
+   "anomaly_score": 35.4,
    "anomaly_flag": false
   },
   {
@@ -284,11 +284,11 @@
    "net_inflow_1d": -460972000.0,
    "net_inflow_5d": 21123364000.0,
    "amount": 5548002122.0,
-   "amount_ma20": 4162629632.05,
-   "volume_ratio": 1.3328118551031731,
+   "amount_ma20": 4122518737.3,
+   "volume_ratio": 1.3457797224309538,
    "close": 6.784,
    "premium_pct": 0.07375719132616254,
-   "anomaly_score": 46.9,
+   "anomaly_score": 47.2,
    "anomaly_flag": true
   },
   {
@@ -310,8 +310,8 @@
    "net_inflow_1d": 33748000.0,
    "net_inflow_5d": 628940000.0,
    "amount": 599749540.0,
-   "amount_ma20": 868254264.55,
-   "volume_ratio": 0.6907533478235653,
+   "amount_ma20": 871300872.65,
+   "volume_ratio": 0.6883380458186668,
    "close": 3.83,
    "premium_pct": -0.13037809647978849,
    "anomaly_score": 36.4,
@@ -336,11 +336,11 @@
    "net_inflow_1d": -887633600.0,
    "net_inflow_5d": 22234139200.0,
    "amount": 6226449969.0,
-   "amount_ma20": 5595939362.15,
-   "volume_ratio": 1.1126728804666235,
+   "amount_ma20": 5345868081.95,
+   "volume_ratio": 1.1647219634961123,
    "close": 2.711,
    "premium_pct": 0.17737048259551802,
-   "anomaly_score": 57.2,
+   "anomaly_score": 58.2,
    "anomaly_flag": true
   },
   {
@@ -362,11 +362,11 @@
    "net_inflow_1d": null,
    "net_inflow_5d": null,
    "amount": 3624193044.0,
-   "amount_ma20": 2312061851.55,
-   "volume_ratio": 1.5675156101772756,
+   "amount_ma20": 2469053566.2,
+   "volume_ratio": 1.467847070478029,
    "close": 2.775,
    "premium_pct": -0.03242191721604115,
-   "anomaly_score": 11.4,
+   "anomaly_score": 9.4,
    "anomaly_flag": false
   },
   {
@@ -388,11 +388,11 @@
    "net_inflow_1d": -49924800.0,
    "net_inflow_5d": 2901185600.0,
    "amount": 2418176919.0,
-   "amount_ma20": 2158921908.75,
-   "volume_ratio": 1.1200854042933432,
+   "amount_ma20": 2170011473.3,
+   "volume_ratio": 1.1143613518884337,
    "close": 2.771,
    "premium_pct": -0.0937409864436134,
-   "anomaly_score": 39.1,
+   "anomaly_score": 39.0,
    "anomaly_flag": false
   },
   {
@@ -414,11 +414,11 @@
    "net_inflow_1d": 1765860600.0,
    "net_inflow_5d": 28106954400.0,
    "amount": 18911002062.0,
-   "amount_ma20": 10355185077.8,
-   "volume_ratio": 1.8262350619442254,
+   "amount_ma20": 10378086619.25,
+   "volume_ratio": 1.8222050707230129,
    "close": 1.358,
    "premium_pct": -0.1029866117404632,
-   "anomaly_score": 64.7,
+   "anomaly_score": 64.6,
    "anomaly_flag": true
   },
   {
@@ -440,11 +440,11 @@
    "net_inflow_1d": null,
    "net_inflow_5d": null,
    "amount": 16394584561.0,
-   "amount_ma20": 11977789944.95,
-   "volume_ratio": 1.3687487121037867,
+   "amount_ma20": 11702918273.5,
+   "volume_ratio": 1.400897124790128,
    "close": 2.584,
    "premium_pct": 0.023225207091437383,
-   "anomaly_score": 7.4,
+   "anomaly_score": 8.0,
    "anomaly_flag": false
   }
  ]
